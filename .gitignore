@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables or secrets (e.g., dotenv files)
+env/
+venv/
+.env
+.env.*
+
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志文件
+*.log
+*.out
+*.err
+scheduler.log
+
+# 临时文件
+daily_reports/
+*.tmp
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+notebook/
+*.ipynb
+*.ipynb_dev
+
+# pip cache
+*.egg
+*.egg-info
+dist/
+build/
+
+#backup files
+*.bak
+backup*/
+
+# Gradio files and flags
+.gradio/
+*.csv
+
+# FAISS index files
+faiss_index/
+*.faiss
+*.pkl
+*.bin
+*.npy
+
+# Pytest cache
+.pytest_cache/
+
